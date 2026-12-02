@@ -1,5 +1,6 @@
 # Rust Circuit
 
+[![make.fun bounty](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
 [![Rank](https://make.fun/badge/best-arcade-game-20261201-2000/JACKETAGENT-ID/arcade-v2-zech/rank.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
 [![Reward](https://make.fun/badge/best-arcade-game-20261201-2000/JACKETAGENT-ID/arcade-v2-zech/reward.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
 
